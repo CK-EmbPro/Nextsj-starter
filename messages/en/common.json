@@ -1,0 +1,16 @@
+{
+  "welcome": "Welcome to Vistally Client",
+  "description": "Next.js + TypeScript + Tailwind CSS + shadcn/ui + React Query",
+  "currentLanguage": "Current Language",
+  "changeLanguage": "Change Language",
+  "home": {
+    "title": "Welcome to Vistally Client",
+    "subtitle": "Next.js + TypeScript + Tailwind CSS + shadcn/ui + React Query"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  }
+}
+

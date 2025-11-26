@@ -1,0 +1,16 @@
+{
+  "welcome": "Murakaza neza kuri Vistally Client",
+  "description": "Next.js + TypeScript + Tailwind CSS + shadcn/ui + React Query",
+  "currentLanguage": "Ururimi rw'ubu",
+  "changeLanguage": "Guhindura ururimi",
+  "home": {
+    "title": "Murakaza neza kuri Vistally Client",
+    "subtitle": "Next.js + TypeScript + Tailwind CSS + shadcn/ui + React Query"
+  },
+  "navigation": {
+    "home": "Ahabanza",
+    "about": "Ibyerekeye",
+    "contact": "Twandikire"
+  }
+}
+
